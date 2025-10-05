@@ -1,5 +1,3 @@
-# Provider configuration for metrics-server module
-
 terraform {
   required_providers {
     helm = {
